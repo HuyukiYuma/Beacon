@@ -1,40 +1,40 @@
 # Beacon Daily Report - AI Agent
 
-比較期間: 2026-12-09T01:18:30 〜 2026-12-10T05:42:28
+比較期間: 2026-12-10T05:42:28 〜 2026-12-11T07:36:44
 
 ## Today's Picture
 
-今回の観測期間（約28.4時間）で、Signal Candidateは10件検出されました。 新規Repositoryの出現は0件でした。 star_growthが最も大きかったのはDietrichGebert/ponytail（+728）でした。 star_growthが正だった10件のうち、上位2件で全体の増加量の約45%を占めています。
+今回の観測期間（約25.9時間）で、Signal Candidateは10件検出されました。 新規Repositoryの出現は0件でした。 star_growthが最も大きかったのはNousResearch/hermes-agent（+680）でした。 star_growthが正だった10件のうち、上位2件で全体の増加量の約47%を占めています。
 
 ## Notable Observed Changes
 
+### NousResearch/hermes-agent
+
+Star growth: +680
+
+今回の観測期間で、観測されたstar_growthの大きい変化の一つ。
+
 ### DietrichGebert/ponytail
 
-Star growth: +728
+Star growth: +666
 
 今回の観測期間で、観測されたstar_growthの大きい変化の一つ。
 
 ### obra/superpowers
 
-Star growth: +565
-
-今回の観測期間で、観測されたstar_growthの大きい変化の一つ。
-
-### ruvnet/ruflo
-
-Star growth: +477
+Star growth: +519
 
 今回の観測期間で、観測されたstar_growthの大きい変化の一つ。
 
 ## Broader Pattern
 
-検出された候補数は10件で、うちstar_growthが正だったのは10件でした。 新規Repositoryとして検出されたのは0件です。 複数キーワードに一致した候補は3件でした。 star_growthが正の候補のうち、上位2件で全体の増加量の約45%を占めています。
+検出された候補数は10件で、うちstar_growthが正だったのは10件でした。 新規Repositoryとして検出されたのは0件です。 複数キーワードに一致した候補は3件でした。 star_growthが正の候補のうち、上位2件で全体の増加量の約47%を占めています。
 
 ## What to Watch
 
+- NousResearch/hermes-agentのstar_growthが次回どう変化するか
 - DietrichGebert/ponytailのstar_growthが次回どう変化するか
 - obra/superpowersのstar_growthが次回どう変化するか
-- ruvnet/rufloのstar_growthが次回どう変化するか
 - 今回大きな増加が見られた3件のRepository以外にも同様の変化が広がるか
 - 新規Repositoryが出現するか
 - keyword coverageに変化があるか
@@ -44,123 +44,43 @@ Star growth: +477
 - Candidates: 10
 - New repositories: 0
 - Tracked repositories: 22
-- Observation period: 28.4 hours
+- Observation period: 25.9 hours
 
 ## Candidate Evidence
-
-### firecrawl/firecrawl
-
-- URL: https://github.com/firecrawl/firecrawl
-- What changed:
-  Star数が増加しました（star_growth: 354）。
-- How large:
-  218394 → 218748（354）
-  1 → 1（0）
-- Persistent or temporary:
-  今回は前回・今回の2時点比較のみに基づく単発の観測結果です。継続的な傾向であるかどうかは、複数回のSnapshot比較が蓄積された段階で判断します。
-- Evidence:
-  - top_star_growth: 新規Repositoryを除いたStar増加数の上位10件に入った
-
-### ruvnet/ruflo
-
-- URL: https://github.com/ruvnet/ruflo
-- What changed:
-  Star数が増加しました（star_growth: 477）。
-- How large:
-  83415 → 83892（477）
-  2 → 2（0）
-- Persistent or temporary:
-  今回は前回・今回の2時点比較のみに基づく単発の観測結果です。継続的な傾向であるかどうかは、複数回のSnapshot比較が蓄積された段階で判断します。
-- Evidence:
-  - top_star_growth: 新規Repositoryを除いたStar増加数の上位10件に入った
-  - multiple_keyword_matches: 現在2件以上のキーワードにヒットしている
-
-### NousResearch/hermes-agent
-
-- URL: https://github.com/NousResearch/hermes-agent
-- What changed:
-  Star数が増加しました（star_growth: 383）。
-- How large:
-  269368 → 269751（383）
-  1 → 1（0）
-- Persistent or temporary:
-  今回は前回・今回の2時点比較のみに基づく単発の観測結果です。継続的な傾向であるかどうかは、複数回のSnapshot比較が蓄積された段階で判断します。
-- Evidence:
-  - top_star_growth: 新規Repositoryを除いたStar増加数の上位10件に入った
-
-### msitarzewski/agency-agents
-
-- URL: https://github.com/msitarzewski/agency-agents
-- What changed:
-  Star数が増加しました（star_growth: 200）。
-- How large:
-  173728 → 173928（200）
-  1 → 1（0）
-- Persistent or temporary:
-  今回は前回・今回の2時点比較のみに基づく単発の観測結果です。継続的な傾向であるかどうかは、複数回のSnapshot比較が蓄積された段階で判断します。
-- Evidence:
-  - top_star_growth: 新規Repositoryを除いたStar増加数の上位10件に入った
 
 ### langchain-ai/langchain
 
 - URL: https://github.com/langchain-ai/langchain
 - What changed:
-  Star数が増加しました（star_growth: 42）。
+  Star数が増加しました（star_growth: 36）。
 - How large:
-  150556 → 150598（42）
+  150598 → 150634（36）
   1 → 1（0）
 - Persistent or temporary:
   今回は前回・今回の2時点比較のみに基づく単発の観測結果です。継続的な傾向であるかどうかは、複数回のSnapshot比較が蓄積された段階で判断します。
 - Evidence:
   - top_star_growth: 新規Repositoryを除いたStar増加数の上位10件に入った
 
-### DietrichGebert/ponytail
+### NousResearch/hermes-agent
 
-- URL: https://github.com/DietrichGebert/ponytail
+- URL: https://github.com/NousResearch/hermes-agent
 - What changed:
-  Star数が増加しました（star_growth: 728）。
+  Star数が増加しました（star_growth: 680）。
 - How large:
-  207293 → 208021（728）
+  269751 → 270431（680）
   1 → 1（0）
 - Persistent or temporary:
   今回は前回・今回の2時点比較のみに基づく単発の観測結果です。継続的な傾向であるかどうかは、複数回のSnapshot比較が蓄積された段階で判断します。
 - Evidence:
   - top_star_growth: 新規Repositoryを除いたStar増加数の上位10件に入った
 
-### crewAIInc/crewAI
+### firecrawl/firecrawl
 
-- URL: https://github.com/crewAIInc/crewAI
+- URL: https://github.com/firecrawl/firecrawl
 - What changed:
-  Star数が増加しました（star_growth: 32）。
+  Star数が増加しました（star_growth: 413）。
 - How large:
-  61639 → 61671（32）
-  2 → 2（0）
-- Persistent or temporary:
-  今回は前回・今回の2時点比較のみに基づく単発の観測結果です。継続的な傾向であるかどうかは、複数回のSnapshot比較が蓄積された段階で判断します。
-- Evidence:
-  - top_star_growth: 新規Repositoryを除いたStar増加数の上位10件に入った
-  - multiple_keyword_matches: 現在2件以上のキーワードにヒットしている
-
-### Tencent/WeKnora
-
-- URL: https://github.com/Tencent/WeKnora
-- What changed:
-  Star数が増加しました（star_growth: 89）。
-- How large:
-  39137 → 39226（89）
-  1 → 1（0）
-- Persistent or temporary:
-  今回は前回・今回の2時点比較のみに基づく単発の観測結果です。継続的な傾向であるかどうかは、複数回のSnapshot比較が蓄積された段階で判断します。
-- Evidence:
-  - top_star_growth: 新規Repositoryを除いたStar増加数の上位10件に入った
-
-### cline/cline
-
-- URL: https://github.com/cline/cline
-- What changed:
-  Star数が増加しました（star_growth: 29）。
-- How large:
-  72129 → 72158（29）
+  218748 → 219161（413）
   1 → 1（0）
 - Persistent or temporary:
   今回は前回・今回の2時点比較のみに基づく単発の観測結果です。継続的な傾向であるかどうかは、複数回のSnapshot比較が蓄積された段階で判断します。
@@ -171,9 +91,89 @@ Star growth: +477
 
 - URL: https://github.com/obra/superpowers
 - What changed:
-  Star数が増加しました（star_growth: 565）。
+  Star数が増加しました（star_growth: 519）。
 - How large:
-  335039 → 335604（565）
+  335604 → 336123（519）
+  2 → 2（0）
+- Persistent or temporary:
+  今回は前回・今回の2時点比較のみに基づく単発の観測結果です。継続的な傾向であるかどうかは、複数回のSnapshot比較が蓄積された段階で判断します。
+- Evidence:
+  - top_star_growth: 新規Repositoryを除いたStar増加数の上位10件に入った
+  - multiple_keyword_matches: 現在2件以上のキーワードにヒットしている
+
+### ruvnet/ruflo
+
+- URL: https://github.com/ruvnet/ruflo
+- What changed:
+  Star数が増加しました（star_growth: 178）。
+- How large:
+  83892 → 84070（178）
+  2 → 2（0）
+- Persistent or temporary:
+  今回は前回・今回の2時点比較のみに基づく単発の観測結果です。継続的な傾向であるかどうかは、複数回のSnapshot比較が蓄積された段階で判断します。
+- Evidence:
+  - top_star_growth: 新規Repositoryを除いたStar増加数の上位10件に入った
+  - multiple_keyword_matches: 現在2件以上のキーワードにヒットしている
+
+### maximhq/bifrost
+
+- URL: https://github.com/maximhq/bifrost
+- What changed:
+  Star数が増加しました（star_growth: 22）。
+- How large:
+  10327 → 10349（22）
+  1 → 1（0）
+- Persistent or temporary:
+  今回は前回・今回の2時点比較のみに基づく単発の観測結果です。継続的な傾向であるかどうかは、複数回のSnapshot比較が蓄積された段階で判断します。
+- Evidence:
+  - top_star_growth: 新規Repositoryを除いたStar増加数の上位10件に入った
+
+### Tencent/WeKnora
+
+- URL: https://github.com/Tencent/WeKnora
+- What changed:
+  Star数が増加しました（star_growth: 87）。
+- How large:
+  39226 → 39313（87）
+  1 → 1（0）
+- Persistent or temporary:
+  今回は前回・今回の2時点比較のみに基づく単発の観測結果です。継続的な傾向であるかどうかは、複数回のSnapshot比較が蓄積された段階で判断します。
+- Evidence:
+  - top_star_growth: 新規Repositoryを除いたStar増加数の上位10件に入った
+
+### msitarzewski/agency-agents
+
+- URL: https://github.com/msitarzewski/agency-agents
+- What changed:
+  Star数が増加しました（star_growth: 204）。
+- How large:
+  173928 → 174132（204）
+  1 → 1（0）
+- Persistent or temporary:
+  今回は前回・今回の2時点比較のみに基づく単発の観測結果です。継続的な傾向であるかどうかは、複数回のSnapshot比較が蓄積された段階で判断します。
+- Evidence:
+  - top_star_growth: 新規Repositoryを除いたStar増加数の上位10件に入った
+
+### DietrichGebert/ponytail
+
+- URL: https://github.com/DietrichGebert/ponytail
+- What changed:
+  Star数が増加しました（star_growth: 666）。
+- How large:
+  208021 → 208687（666）
+  1 → 1（0）
+- Persistent or temporary:
+  今回は前回・今回の2時点比較のみに基づく単発の観測結果です。継続的な傾向であるかどうかは、複数回のSnapshot比較が蓄積された段階で判断します。
+- Evidence:
+  - top_star_growth: 新規Repositoryを除いたStar増加数の上位10件に入った
+
+### crewAIInc/crewAI
+
+- URL: https://github.com/crewAIInc/crewAI
+- What changed:
+  Star数が増加しました（star_growth: 55）。
+- How large:
+  61671 → 61726（55）
   2 → 2（0）
 - Persistent or temporary:
   今回は前回・今回の2時点比較のみに基づく単発の観測結果です。継続的な傾向であるかどうかは、複数回のSnapshot比較が蓄積された段階で判断します。
