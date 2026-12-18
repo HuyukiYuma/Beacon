@@ -1,5 +1,10 @@
 [
   {
+    "file_name": "github_AI_Agent_2026-12-18_194517.json",
+    "collected_at": "2026-12-18T19:45:17",
+    "repository_count": 22
+  },
+  {
     "file_name": "github_AI_Agent_2026-12-17_194443.json",
     "collected_at": "2026-12-17T19:44:43",
     "repository_count": 22
@@ -17,11 +22,6 @@
   {
     "file_name": "github_AI_Agent_2026-12-15_120000.json",
     "collected_at": "2026-12-15T12:00:00",
-    "repository_count": 22
-  },
-  {
-    "file_name": "github_AI_Agent_2026-12-14_054012.json",
-    "collected_at": "2026-12-14T05:40:12",
     "repository_count": 22
   }
 ]
