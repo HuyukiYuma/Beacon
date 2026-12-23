@@ -1,125 +1,131 @@
 {
   "theme": "AI Agent",
-  "collected_at": "2026-12-22T20:51:13",
+  "collected_at": "2026-12-23T20:41:14",
   "repositories": [
     {
       "name": "obra/superpowers",
       "hits": 2,
-      "stars": 342314,
+      "stars": 342844,
       "url": "https://github.com/obra/superpowers"
     },
     {
       "name": "ruvnet/ruflo",
       "hits": 2,
-      "stars": 84962,
+      "stars": 85059,
       "url": "https://github.com/ruvnet/ruflo"
     },
     {
       "name": "crewAIInc/crewAI",
       "hits": 2,
-      "stars": 62142,
+      "stars": 62180,
       "url": "https://github.com/crewAIInc/crewAI"
     },
     {
       "name": "NousResearch/hermes-agent",
       "hits": 1,
-      "stars": 275469,
+      "stars": 275723,
       "url": "https://github.com/NousResearch/hermes-agent"
     },
     {
       "name": "firecrawl/firecrawl",
       "hits": 1,
-      "stars": 223073,
+      "stars": 223431,
       "url": "https://github.com/firecrawl/firecrawl"
     },
     {
       "name": "DietrichGebert/ponytail",
       "hits": 1,
-      "stars": 218276,
+      "stars": 218790,
       "url": "https://github.com/DietrichGebert/ponytail"
     },
     {
       "name": "msitarzewski/agency-agents",
       "hits": 1,
-      "stars": 177352,
+      "stars": 177522,
       "url": "https://github.com/msitarzewski/agency-agents"
     },
     {
       "name": "langchain-ai/langchain",
       "hits": 1,
-      "stars": 151104,
+      "stars": 151141,
       "url": "https://github.com/langchain-ai/langchain"
     },
     {
       "name": "cline/cline",
       "hits": 1,
-      "stars": 72301,
+      "stars": 72317,
       "url": "https://github.com/cline/cline"
     },
     {
       "name": "FoundationAgents/MetaGPT",
       "hits": 1,
-      "stars": 71844,
+      "stars": 71853,
       "url": "https://github.com/FoundationAgents/MetaGPT"
     },
     {
       "name": "microsoft/autogen",
       "hits": 1,
-      "stars": 62047,
+      "stars": 62042,
       "url": "https://github.com/microsoft/autogen"
     },
     {
       "name": "Tencent/WeKnora",
       "hits": 1,
-      "stars": 39843,
+      "stars": 39909,
       "url": "https://github.com/Tencent/WeKnora"
     },
     {
       "name": "vxcontrol/pentagi",
       "hits": 1,
-      "stars": 36746,
+      "stars": 36798,
       "url": "https://github.com/vxcontrol/pentagi"
     },
     {
       "name": "QwenLM/qwen-code",
       "hits": 1,
-      "stars": 31532,
+      "stars": 31542,
       "url": "https://github.com/QwenLM/qwen-code"
     },
     {
       "name": "vercel/ai",
       "hits": 1,
-      "stars": 28693,
+      "stars": 28710,
       "url": "https://github.com/vercel/ai"
     },
     {
       "name": "NirDiamant/GenAI_Agents",
       "hits": 1,
-      "stars": 25365,
+      "stars": 25373,
       "url": "https://github.com/NirDiamant/GenAI_Agents"
     },
     {
       "name": "muratcankoylan/Agent-Skills-for-Context-Engineering",
       "hits": 1,
-      "stars": 18567,
+      "stars": 18570,
       "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering"
     },
     {
       "name": "cft0808/edict",
       "hits": 1,
-      "stars": 17181,
+      "stars": 17179,
       "url": "https://github.com/cft0808/edict"
     },
     {
       "name": "raga-ai-hub/RagaAI-Catalyst",
       "hits": 1,
-      "stars": 16197,
+      "stars": 16196,
       "url": "https://github.com/raga-ai-hub/RagaAI-Catalyst"
+    },
+    {
+      "name": "botpress/botpress",
+      "hits": 1,
+      "stars": 15035,
+      "url": "https://github.com/botpress/botpress"
     },
     {
       "name": "maximhq/bifrost",
       "hits": 1,
-      "stars": 10609,
+      "stars": 10640,
       "url": "https://github.com/maximhq/bifrost"
     },
     {
@@ -127,12 +133,6 @@
       "hits": 1,
       "stars": 9559,
       "url": "https://github.com/strands-agents/harness-sdk"
-    },
-    {
-      "name": "openai/openai-cs-agents-demo",
-      "hits": 1,
-      "stars": 6643,
-      "url": "https://github.com/openai/openai-cs-agents-demo"
     }
   ]
 }
