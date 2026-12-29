@@ -1,38 +1,145 @@
 {
   "theme": "AI Agent",
   "period": {
-    "previous": "2026-12-27T19:46:23",
-    "current": "2026-12-29T00:11:08",
-    "elapsed_seconds": 102285.0,
-    "elapsed_hours": 28.4125
+    "previous": "2026-12-29T00:11:08",
+    "current": "2026-12-29T21:49:56",
+    "elapsed_seconds": 77928.0,
+    "elapsed_hours": 21.64666666666667
   },
   "candidates": [
     {
-      "name": "vxcontrol/pentagi",
-      "url": "https://github.com/vxcontrol/pentagi",
-      "previous_stars": 37031,
-      "current_stars": 37151,
-      "star_growth": 120,
+      "name": "ruvnet/ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "previous_stars": 85550,
+      "current_stars": 85621,
+      "star_growth": 71,
+      "previous_hits": 2,
+      "current_hits": 2,
+      "hit_change": 0,
+      "is_new": false,
+      "star_growth_per_hour": 3.279950723744995,
+      "selection_reasons": [
+        "top_star_growth",
+        "multiple_keyword_matches"
+      ]
+    },
+    {
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "previous_stars": 345065,
+      "current_stars": 345558,
+      "star_growth": 493,
+      "previous_hits": 2,
+      "current_hits": 2,
+      "hit_change": 0,
+      "is_new": false,
+      "star_growth_per_hour": 22.77486910994764,
+      "selection_reasons": [
+        "top_star_growth",
+        "multiple_keyword_matches"
+      ]
+    },
+    {
+      "name": "msitarzewski/agency-agents",
+      "url": "https://github.com/msitarzewski/agency-agents",
+      "previous_stars": 178671,
+      "current_stars": 178954,
+      "star_growth": 283,
       "previous_hits": 1,
       "current_hits": 1,
       "hit_change": 0,
       "is_new": false,
-      "star_growth_per_hour": 4.223493180818301,
+      "star_growth_per_hour": 13.07360640591315,
       "selection_reasons": [
         "top_star_growth"
       ]
     },
     {
-      "name": "ruvnet/ruflo",
-      "url": "https://github.com/ruvnet/ruflo",
-      "previous_stars": 85428,
-      "current_stars": 85550,
-      "star_growth": 122,
+      "name": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "previous_stars": 221182,
+      "current_stars": 221819,
+      "star_growth": 637,
+      "previous_hits": 1,
+      "current_hits": 1,
+      "hit_change": 0,
+      "is_new": false,
+      "star_growth_per_hour": 29.427163535571296,
+      "selection_reasons": [
+        "top_star_growth"
+      ]
+    },
+    {
+      "name": "QwenLM/qwen-code",
+      "url": "https://github.com/QwenLM/qwen-code",
+      "previous_stars": 31649,
+      "current_stars": 31678,
+      "star_growth": 29,
+      "previous_hits": 1,
+      "current_hits": 1,
+      "hit_change": 0,
+      "is_new": false,
+      "star_growth_per_hour": 1.3396981829380965,
+      "selection_reasons": [
+        "top_star_growth"
+      ]
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "previous_stars": 276972,
+      "current_stars": 277444,
+      "star_growth": 472,
+      "previous_hits": 1,
+      "current_hits": 1,
+      "hit_change": 0,
+      "is_new": false,
+      "star_growth_per_hour": 21.804742839544193,
+      "selection_reasons": [
+        "top_star_growth"
+      ]
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "previous_stars": 225026,
+      "current_stars": 225489,
+      "star_growth": 463,
+      "previous_hits": 1,
+      "current_hits": 1,
+      "hit_change": 0,
+      "is_new": false,
+      "star_growth_per_hour": 21.388974437942714,
+      "selection_reasons": [
+        "top_star_growth"
+      ]
+    },
+    {
+      "name": "vxcontrol/pentagi",
+      "url": "https://github.com/vxcontrol/pentagi",
+      "previous_stars": 37151,
+      "current_stars": 37217,
+      "star_growth": 66,
+      "previous_hits": 1,
+      "current_hits": 1,
+      "hit_change": 0,
+      "is_new": false,
+      "star_growth_per_hour": 3.0489682784108405,
+      "selection_reasons": [
+        "top_star_growth"
+      ]
+    },
+    {
+      "name": "crewAIInc/crewAI",
+      "url": "https://github.com/crewAIInc/crewAI",
+      "previous_stars": 62356,
+      "current_stars": 62388,
+      "star_growth": 32,
       "previous_hits": 2,
       "current_hits": 2,
       "hit_change": 0,
       "is_new": false,
-      "star_growth_per_hour": 4.29388473383194,
+      "star_growth_per_hour": 1.4782876501385893,
       "selection_reasons": [
         "top_star_growth",
         "multiple_keyword_matches"
@@ -41,123 +148,16 @@
     {
       "name": "Tencent/WeKnora",
       "url": "https://github.com/Tencent/WeKnora",
-      "previous_stars": 40114,
-      "current_stars": 40202,
-      "star_growth": 88,
+      "previous_stars": 40202,
+      "current_stars": 40246,
+      "star_growth": 44,
       "previous_hits": 1,
       "current_hits": 1,
       "hit_change": 0,
       "is_new": false,
-      "star_growth_per_hour": 3.097228332600088,
+      "star_growth_per_hour": 2.0326455189405603,
       "selection_reasons": [
         "top_star_growth"
-      ]
-    },
-    {
-      "name": "msitarzewski/agency-agents",
-      "url": "https://github.com/msitarzewski/agency-agents",
-      "previous_stars": 178362,
-      "current_stars": 178671,
-      "star_growth": 309,
-      "previous_hits": 1,
-      "current_hits": 1,
-      "hit_change": 0,
-      "is_new": false,
-      "star_growth_per_hour": 10.875494940607126,
-      "selection_reasons": [
-        "top_star_growth"
-      ]
-    },
-    {
-      "name": "NousResearch/hermes-agent",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "previous_stars": 276655,
-      "current_stars": 276972,
-      "star_growth": 317,
-      "previous_hits": 1,
-      "current_hits": 1,
-      "hit_change": 0,
-      "is_new": false,
-      "star_growth_per_hour": 11.15706115266168,
-      "selection_reasons": [
-        "top_star_growth"
-      ]
-    },
-    {
-      "name": "firecrawl/firecrawl",
-      "url": "https://github.com/firecrawl/firecrawl",
-      "previous_stars": 224566,
-      "current_stars": 225026,
-      "star_growth": 460,
-      "previous_hits": 1,
-      "current_hits": 1,
-      "hit_change": 0,
-      "is_new": false,
-      "star_growth_per_hour": 16.190057193136823,
-      "selection_reasons": [
-        "top_star_growth"
-      ]
-    },
-    {
-      "name": "langchain-ai/langchain",
-      "url": "https://github.com/langchain-ai/langchain",
-      "previous_stars": 151254,
-      "current_stars": 151303,
-      "star_growth": 49,
-      "previous_hits": 1,
-      "current_hits": 1,
-      "hit_change": 0,
-      "is_new": false,
-      "star_growth_per_hour": 1.7245930488341399,
-      "selection_reasons": [
-        "top_star_growth"
-      ]
-    },
-    {
-      "name": "DietrichGebert/ponytail",
-      "url": "https://github.com/DietrichGebert/ponytail",
-      "previous_stars": 220495,
-      "current_stars": 221182,
-      "star_growth": 687,
-      "previous_hits": 1,
-      "current_hits": 1,
-      "hit_change": 0,
-      "is_new": false,
-      "star_growth_per_hour": 24.179498460184778,
-      "selection_reasons": [
-        "top_star_growth"
-      ]
-    },
-    {
-      "name": "obra/superpowers",
-      "url": "https://github.com/obra/superpowers",
-      "previous_stars": 344467,
-      "current_stars": 345065,
-      "star_growth": 598,
-      "previous_hits": 2,
-      "current_hits": 2,
-      "hit_change": 0,
-      "is_new": false,
-      "star_growth_per_hour": 21.04707435107787,
-      "selection_reasons": [
-        "top_star_growth",
-        "multiple_keyword_matches"
-      ]
-    },
-    {
-      "name": "crewAIInc/crewAI",
-      "url": "https://github.com/crewAIInc/crewAI",
-      "previous_stars": 62313,
-      "current_stars": 62356,
-      "star_growth": 43,
-      "previous_hits": 2,
-      "current_hits": 2,
-      "hit_change": 0,
-      "is_new": false,
-      "star_growth_per_hour": 1.5134183897932247,
-      "selection_reasons": [
-        "top_star_growth",
-        "multiple_keyword_matches"
       ]
     }
   ]
